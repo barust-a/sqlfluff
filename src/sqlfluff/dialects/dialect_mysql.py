@@ -1156,6 +1156,9 @@ class CreateTableStatementSegment(ansi.CreateTableStatementSegment):
                     ),
                 ),
             ),
+            # Table options may be separated by commas:
+            # https://dev.mysql.com/doc/refman/8.4/en/create-table.html
+            Ref("CommaSegment"),
         ),
     )
 
